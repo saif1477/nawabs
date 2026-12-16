@@ -95,3 +95,10 @@ The application features multi-tier real-time state synchronization:
 2. **BroadcastChannel:** Instantly syncs across multiple tabs in the same browser session.
 3. **Local Central Server:** Native Node.js HTTP server with SQLite persistence (`staff.db`).
 4. **Google Firebase:** Cloud Firestore & Firebase Auth integration preconfigured via `firebase-config.js`.
+
+
+Team
+| Reg. No | Names | | 2025DAMBT10162 | SHAIK SAMEER | | 2025DAMBT10160 | SHAIK AREEFA | | 2025DAMBT1092 | A. VISHNU NAGA VENKAT | | 2025DAMBT10120 | JHANAVI | 
+
+Supervisor: Dr. T. Kameshwarao M.Tech (Ph.D), Professor
+
