@@ -97,8 +97,12 @@ The application features multi-tier real-time state synchronization:
 4. **Google Firebase:** Cloud Firestore & Firebase Auth integration preconfigured via `firebase-config.js`.
 
 
-Team
-| Reg. No | Names | | 2025DAMBT10162 | SHAIK SAMEER | | 2025DAMBT10160 | SHAIK AREEFA | | 2025DAMBT1092 | A. VISHNU NAGA VENKAT | | 2025DAMBT10120 | JHANAVI | 
+### Team
+| Reg. No | Names |
+ | 2025DAMBT10162 | SHAIK SAMEER |
+ | 2025DAMBT10160 | SHAIK AREEFA |
+ | 2025DAMBT1092 | A. VISHNU NAGA VENKAT |
+ | 2025DAMBT10120 | JHANAVI | 
 
 Supervisor: Dr. T. Kameshwarao M.Tech (Ph.D), Professor
 
